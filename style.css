@@ -1,0 +1,306 @@
+body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    color: #ffffff;
+    line-height: 1.6;
+    font-size: 16px;
+    text-align: justify;
+    text-transform: none;
+    letter-spacing: 0.05em;
+    word-spacing: 0.1em;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-image: linear-gradient(to right, #000000, #369c2881);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 30px;  
+    margin: 20px auto;
+    max-width: 1200px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+
+}
+
+h1, h2, h3 {
+    color: #ffffff;
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    word-spacing: 0.1em;
+    line-height: 1.5;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+
+}
+
+
+
+#sc{
+    background-color: #00ffc8;
+    border: 1px solid #ff0000;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    transition: background-color 0.3s ease;
+    text-align: center;
+    font-size: 1.2em;
+    font-family: 'Courier New', Courier, monospace;
+    color: #06001b;
+    font-weight: bold;
+}
+
+#sc:hover {
+    background-color: #00e6b3;
+    cursor: pointer;
+}
+
+#sc:active {
+    background-color: #00b38f;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+    transform: scale(0.98);
+    transition: background-color 0.1s ease, transform 0.1s ease;
+    color: #000;
+    font-weight: normal;
+    text-decoration: underline;
+    text-decoration-color: #ff0000;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    font-style: italic;
+    letter-spacing: 0.05em;
+    word-spacing: 0.1em;
+    line-height: 1.5;
+    text-transform: uppercase;
+    background-image: linear-gradient(to right, #00ffc8, #00e6b3);
+    background-size: 200% 100%;
+    background-position: right center;
+    animation: pulse 1.5s infinite alternate;
+}
+
+@keyframes pulse {
+    0% {
+        background-position: left center;
+    }
+    100% {
+        background-position: right center;
+    }
+}
+
+#sc:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 0, 0, 0.5);
+    background-color: #00b38f;
+    color: #000000;
+}
+
+#pos{
+    position: flex;
+    bottom: 20px;
+    right: 20px;
+    background-color: #ff0000;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    font-size: 1em;
+    font-family: 'Arial', sans-serif;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    word-spacing: 0.1em;
+    line-height: 1.5;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+#pos:hover {
+    background-color: #e60000;
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+
+#pos:active {
+    background-color: #b30000;
+    transform: translateY(0);
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.2);
+    color: #ffffff;
+    text-decoration: underline;
+    text-decoration-color: #ffcccc;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    font-style: italic;
+    letter-spacing: 0.05em;
+    word-spacing: 0.1em;
+    line-height: 1.5;
+    text-transform: uppercase;
+    background-image: linear-gradient(to right, #ff0000, #e60000);
+    background-size: 200% 100%;
+    background-position: right center;
+    animation: pulse 1.5s infinite alternate;
+}
+
+#pos:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(255, 0, 0, 0.5);
+    background-color: #b30000;
+    color: #ffffff;
+    text-decoration: underline;
+    text-decoration-color: #ffcccc;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    font-style: italic; 
+    letter-spacing: 0.05em;
+    word-spacing: 0.1em;
+    line-height: 1.5;
+    text-transform: uppercase;
+    background-image: linear-gradient(to right, #ececec, #0f00e6);
+    background-size: 200% 100%;
+    background-position: right center;
+    animation: pulse 1.5s infinite alternate;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+#pos:focus:hover {
+    background-color: #b30000;
+    color: #ffffff;
+    text-decoration: underline;
+    text-decoration-color: #ffcccc;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    font-style: italic; 
+    letter-spacing: 0.05em;
+    word-spacing: 0.1em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+#pos:focus:active {
+    background-color: #b30000;
+    color: #ffffff;
+    text-decoration: underline;
+    text-decoration-color: #ffcccc;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    font-style: italic; 
+    letter-spacing: 0.05em;
+    word-spacing: 0.1em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+#pos:focus:active:hover {
+    background-color: #b30000;
+    color: #ffffff;
+    text-decoration: underline;
+    text-decoration-color: #ffcccc;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    font-style: italic; 
+    letter-spacing: 0.05em;
+    word-spacing: 0.1em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+#pos:focus:active:focus {
+    background-color: #b30000;
+    color: #ffffff;
+    text-decoration: underline;
+    text-decoration-color: #ffcccc;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    font-style: italic; 
+    letter-spacing: 0.05em;
+    word-spacing: 0.1em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+#pos:focus:active:hover:focus {
+    background-color: #b30000;
+    color: #ffffff;
+    text-decoration: underline;
+    text-decoration-color: #ffcccc;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    font-style: italic; 
+    letter-spacing: 0.05em;
+    word-spacing: 0.1em;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+#num{
+    position: static;
+    top: 20px;
+    left: 20px;
+    background-color: #48ff00;
+    color: #070707;
+    padding: 10px 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(25, 0, 255, 0.2);
+    font-size: 1em;
+    font-family: 'Arial', sans-serif;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    word-spacing: 0.1em;
+    line-height: 1.5;
+    margin: auto;
+    margin-bottom: auto;
+    padding: 10px 20px;
+
+}
+
+#num:hover {
+    background-color: #3cff00;
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+
+.btn{
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    font-size: 1em;
+    font-family: 'Arial', sans-serif;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    cursor: pointer;
+    text-align: center;
+    font-weight: bold;
+    margin: auto;
+    position: relative;
+    display: inline-block;
+    margin-top: 20px;
+}
